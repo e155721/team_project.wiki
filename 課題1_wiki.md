@@ -1,2 +1,1 @@
-Welcome to the team_project wiki!
-みやぎだよ〜
+永田有海
